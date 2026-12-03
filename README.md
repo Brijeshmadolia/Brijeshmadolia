@@ -10,7 +10,7 @@
 👨‍💻 About Me
 </strong>
 <p>
-I am a Principal Engineer with 18+ years of experience in telecommunications and software engineering, specializing in mobile network architecture, 5G Core systems, protocol engineering, and high-performance software development.
+I am a Principal Engineer with 15+ years of experience in telecommunications and software engineering, specializing in mobile network architecture, 5G Core systems, protocol engineering, and high-performance software development.
 
 My engineering interests span across telecommunications, modern C++, Linux systems programming, distributed architectures, and emerging AI technologies.
 
