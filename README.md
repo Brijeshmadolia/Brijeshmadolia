@@ -3,7 +3,7 @@
   <h3>Principal Engineer | 5G Core [AMF SMF UPF] | VoNR | VoLTE | IMS | Modern C++ | Linux Networking</h3>
   <p><strong>Building the Intelligence Behind Next-Generation Networks.</strong></p>
   <a href="https://github.com/Brijeshmadolia"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"  alt="Follow on GitHub"></a>
-  <a href="https://www.linkedin.com/in/brijesh-madolia-b3876014/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/brijesh-madolia/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </div>
 <hr>
 <strong align="left">
